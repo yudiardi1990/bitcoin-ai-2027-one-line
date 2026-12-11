@@ -1,0 +1,6 @@
+By the end of 2027, AI agents will use Bitcoin for some cross-border payments, but most will still pay through cards or stablecoins.
+Bitcoin may settle a visible share of agent-to-agent payments in 2027, though stablecoins will likely remain the default.
+In 2027, more AI agents will talk about paying in bitcoin than actually settle payments on-chain.
+By 2027’s end, at least one widely used AI agent will offer Bitcoin payments, but usage will remain a niche feature.
+Bitcoin’s role in AI commerce will grow in 2027, yet most agent payments will still happen off-chain or in fiat-linked tokens.
+By the end of 2027, Bitcoin will be a real but minority rail for AI-agent payments—not the money most agents use.
